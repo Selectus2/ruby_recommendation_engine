@@ -1,0 +1,11 @@
+<h1>Recommendations for <%= @user.name %></h1>
+
+<p><strong>AI Summary:</strong> <%= @message %></p>
+
+<ul>
+  <% @recommended_products.each do |product| %>
+    <li>
+      <%= product.name %> (<%= product.sku %>) — $<%= product.price %>
+    </li>
+  <% end %>
+</ul>
